@@ -1,8 +1,9 @@
 {
   "name": "Mesh Spirits",
+  "inscription_icon": "e67e1d562d807b7cf6acb3e6b7b85e3e9dbca8f2ffa6dabfcb99199b53e279c9i0",
   "supply": "4223",
   "slug": "meshspirit",
-  "description": "Mesh Spirits (ms.allonedao.com) is a collection of spirits specifically crafted for Bitcoin Ordinals. It was designed by the original creator of the Beatles NFT, powered by the aWSB Beatles community.",
+  "description": "Mesh Spirits is a collection of spirits specifically crafted for Bitcoin Ordinals. It was designed by the original creator of the Beatles NFT, powered by the aWSB Beatles community.",
   "twitter_link": "https://x.com/MeshBeatles",
   "discord_link": "https://discord.gg/DnXTSE3eC9",
   "website_link": "https://ms.allonedao.com/"
